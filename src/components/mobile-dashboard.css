@@ -1,0 +1,396 @@
+@media (max-width: 767px) {
+  .dashboard-content > section[aria-label="Dashboard KPIs"] {
+    display: none;
+  }
+
+  .mobile-shopdesk-dark {
+    --background: #101213;
+    --foreground: #f7f3ed;
+    --card: #1b1e1f;
+    --card-foreground: #f7f3ed;
+    --popover: #1b1e1f;
+    --popover-foreground: #f7f3ed;
+    --muted: #282c2d;
+    --muted-foreground: #b1b3b1;
+    --border: #343839;
+    --input: #464a4a;
+    --secondary: #2e9c4d;
+    --secondary-foreground: #fff;
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  .mobile-shopdesk-dark .dashboard-canvas {
+    background: transparent;
+  }
+
+  .mobile-shopdesk-dark .dashboard-canvas::before,
+  .mobile-shopdesk-dark .dashboard-canvas::after {
+    display: none;
+  }
+
+  .mobile-pulse {
+    display: grid;
+    gap: 12px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .mobile-pulse-heading {
+    margin-bottom: 5px;
+  }
+
+  .mobile-pulse-heading h1 {
+    font-size: clamp(27px, 7vw, 34px);
+    font-weight: 750;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+  }
+
+  .mobile-pulse-heading p {
+    margin-top: 5px;
+    color: #b8bab7;
+    font-size: 14px;
+  }
+
+  .mobile-pulse-periods {
+    display: flex;
+    padding: 3px;
+    border: 1px solid #3b3e3e;
+    border-radius: 13px;
+    background: #191b1c;
+  }
+
+  .mobile-pulse-periods button {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    border-radius: 10px;
+    color: #dedfdb;
+    font-size: 14px;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+
+  .mobile-pulse-periods button.is-selected {
+    background: #f2581a;
+    color: #fffdf8;
+  }
+
+  .mobile-pulse-periods button:focus-visible,
+  .mobile-pulse-entry:focus-visible,
+  .mobile-pulse-appointment a:focus-visible {
+    outline: 2px solid #ffab72;
+    outline-offset: 2px;
+  }
+
+  .mobile-pulse-freshness {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 13px;
+    border: 1px solid #73501c;
+    border-radius: 13px;
+    background: #302314;
+    color: #ffd58e;
+  }
+
+  .mobile-pulse-freshness svg {
+    width: 19px;
+    height: 19px;
+    flex: none;
+  }
+
+  .mobile-pulse-freshness p {
+    min-width: 0;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+
+  .mobile-pulse-freshness strong,
+  .mobile-pulse-freshness span {
+    display: block;
+  }
+
+  .mobile-pulse-freshness strong {
+    font-weight: 650;
+  }
+
+  .mobile-pulse-profit,
+  .mobile-pulse-small-metric,
+  .mobile-pulse-mechanics,
+  .mobile-pulse-appointment {
+    min-width: 0;
+    border: 1px solid #35393a;
+    border-radius: 15px;
+    background: #1b1f20;
+    box-shadow: inset 0 1px rgb(255 255 255 / 3%);
+  }
+
+  .mobile-pulse-profit,
+  .mobile-pulse-mechanics,
+  .mobile-pulse-appointment {
+    padding: 16px;
+  }
+
+  .mobile-pulse-profit-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+  }
+
+  .mobile-pulse-metric-label,
+  .mobile-pulse-section-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+
+  .mobile-pulse-metric-label > span:last-child,
+  .mobile-pulse-section-title > span:nth-child(2) {
+    min-width: 0;
+  }
+
+  .mobile-pulse-metric-label strong,
+  .mobile-pulse-section-title strong {
+    display: block;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .mobile-pulse-metric-label small,
+  .mobile-pulse-section-title small,
+  .mobile-pulse-small-metric small {
+    display: block;
+    margin-top: 3px;
+    color: #f4f7f8;
+    font-size: 0.95rem;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    line-height: 1.25;
+    text-transform: uppercase;
+  }
+
+  .mobile-pulse-icon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: none;
+    place-items: center;
+    border-radius: 50%;
+  }
+
+  .mobile-pulse-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mobile-pulse-icon.is-green {
+    background: #2e9c4d;
+    color: white;
+  }
+  .mobile-pulse-icon.is-orange {
+    background: #f2581a;
+    color: white;
+  }
+  .mobile-pulse-icon.is-neutral {
+    background: #343839;
+    color: #f7f3ed;
+  }
+
+  .mobile-pulse-profit-top > p {
+    font-size: clamp(27px, 8vw, 39px);
+    font-weight: 750;
+    letter-spacing: -0.045em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .mobile-pulse-profit-top > p.is-missing,
+  .mobile-pulse-small-metric > strong.is-missing {
+    max-width: 50%;
+    color: #b8bab7;
+    font-size: 16px;
+    letter-spacing: normal;
+    white-space: normal;
+  }
+
+  .mobile-pulse-comparison {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 2px solid #f2581a;
+  }
+
+  .mobile-pulse-comparison span {
+    display: flex;
+    gap: 5px;
+    align-items: baseline;
+    white-space: nowrap;
+  }
+
+  .mobile-pulse-comparison small {
+    color: #b8bab7;
+    font-size: 12px;
+  }
+
+  .mobile-pulse-comparison strong {
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .mobile-pulse-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .mobile-pulse-small-metric {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 7px;
+    padding: 12px;
+  }
+
+  .mobile-pulse-small-metric .mobile-pulse-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .mobile-pulse-small-metric .mobile-pulse-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .mobile-pulse-small-metric p {
+    min-width: 0;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.15;
+  }
+
+  .mobile-pulse-small-metric strong {
+    grid-column: 1 / -1;
+    margin-top: 7px;
+    font-size: 33px;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .mobile-pulse-mechanic-list {
+    margin-top: 10px;
+  }
+
+  .mobile-pulse-mechanic {
+    display: grid;
+    grid-template-columns: minmax(56px, 0.7fr) minmax(50px, 2fr) auto;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 10px 0;
+    border-bottom: 1px solid #343839;
+    font-size: 1.15rem;
+  }
+
+  .mobile-pulse-mechanic:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  .mobile-pulse-mechanic > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .mobile-pulse-mechanic strong {
+    min-width: 3.5rem;
+    text-align: right;
+    font-size: 1.45rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 750;
+  }
+  .mobile-pulse-track {
+    height: 6px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #3b3f40;
+  }
+  .mobile-pulse-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: #f2581a;
+  }
+
+  .mobile-pulse-appointment .mobile-pulse-section-title > strong {
+    flex: 1;
+  }
+  .mobile-pulse-appointment a {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    min-height: 44px;
+    color: #ff824a;
+    font-size: 13px;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .mobile-pulse-appointment a svg {
+    width: 16px;
+    height: 16px;
+  }
+  .mobile-pulse-appointment-detail {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+    margin-top: 10px;
+  }
+  .mobile-pulse-appointment-detail > strong {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .mobile-pulse-appointment-detail p {
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+  .mobile-pulse-appointment-detail small {
+    display: block;
+    margin-top: 3px;
+    color: #b8bab7;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+  .mobile-pulse-empty {
+    margin-top: 10px;
+    color: #b8bab7;
+    font-size: 13px;
+  }
+
+  .mobile-pulse-entry {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    border-radius: 13px;
+    background: #f2581a;
+    color: #fffdf8;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .mobile-pulse-entry svg {
+    width: 18px;
+    height: 18px;
+  }
+  .mobile-pulse-entry:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

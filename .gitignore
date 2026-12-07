@@ -1,0 +1,11 @@
+.env*
+node_modules/
+.output/
+.vite/
+.nitro/
+dist/
+.npm-cache/
+.bun-cache/
+*.log
+.pw-browsers/
+.build-home/
